@@ -1,0 +1,130 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "ssc_14:structure/furniture/chair/folding/furniture_chair_folding",
+		"particle": "ssc_14:structure/furniture/chair/folding/furniture_chair_folding"
+	},
+	"elements": [
+		{
+			"from": [3, 7, 2],
+			"to": [13, 8, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7.5, 7]},
+			"faces": {
+				"north": {"uv": [9, 5.5, 14, 6], "texture": "#0"},
+				"east": {"uv": [9, 6, 14, 6.5], "texture": "#0"},
+				"south": {"uv": [9, 6.5, 14, 7], "texture": "#0"},
+				"west": {"uv": [14, 6, 9, 6.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 5, 5], "texture": "#0"},
+				"down": {"uv": [0, 5, 5, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [13, -1, 7],
+			"to": [14, 18, 9],
+			"rotation": {"angle": 30, "axis": "x", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [7, 4.5, 7.5, 14], "texture": "#0"},
+				"east": {"uv": [5, 4.5, 6, 14], "texture": "#0"},
+				"south": {"uv": [7.5, 4.5, 8, 14], "texture": "#0"},
+				"west": {"uv": [6, 4.5, 5, 14], "texture": "#0"},
+				"up": {"uv": [6, 9.5, 6.5, 10.5], "texture": "#0"},
+				"down": {"uv": [6.5, 9.5, 7, 10.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, -1, 7],
+			"to": [3, 18, 9],
+			"rotation": {"angle": 30, "axis": "x", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [7.5, 4.5, 7, 14], "texture": "#0"},
+				"east": {"uv": [5, 4.5, 6, 14], "texture": "#0"},
+				"south": {"uv": [8, 4.5, 7.5, 14], "texture": "#0"},
+				"west": {"uv": [6, 4.5, 5, 14], "texture": "#0"},
+				"up": {"uv": [6.5, 9.5, 6, 10.5], "texture": "#0"},
+				"down": {"uv": [7, 9.5, 6.5, 10.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3, 10, 7.5],
+			"to": [13, 19, 8.5],
+			"rotation": {"angle": 30, "axis": "x", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [5, 0, 10, 4.5], "texture": "#0"},
+				"east": {"uv": [9, 7, 9.5, 11.5], "texture": "#0"},
+				"south": {"uv": [10, 0, 5, 4.5], "texture": "#0"},
+				"west": {"uv": [9.5, 7, 9, 11.5], "texture": "#0"},
+				"up": {"uv": [8, 4.5, 13, 5], "texture": "#0"},
+				"down": {"uv": [8, 5, 13, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [10, 17, 8.5],
+			"to": [6, 16, 7.5],
+			"rotation": {"angle": 30, "axis": "x", "origin": [8, 8, 8]},
+			"faces": {
+				"east": {"uv": [0, 10, 0.5, 10.5], "texture": "#0"},
+				"west": {"uv": [0, 10, 0.5, 10.5], "texture": "#0"},
+				"up": {"uv": [9.5, 7, 11.5, 7.5], "texture": "#0"},
+				"down": {"uv": [9.5, 7.5, 11.5, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [13.025, -1.5, 8.86603],
+			"to": [13.975, 8.5, 10.86603],
+			"rotation": {"angle": -30, "axis": "x", "origin": [8, 7.5, 8.86603]},
+			"faces": {
+				"north": {"uv": [8, 5.5, 8.5, 10.5], "texture": "#0"},
+				"east": {"uv": [6, 4.5, 7, 9.5], "texture": "#0"},
+				"south": {"uv": [8.5, 5.5, 9, 10.5], "texture": "#0"},
+				"west": {"uv": [7, 4.5, 6, 9.5], "texture": "#0"},
+				"up": {"uv": [9.5, 8, 10, 9], "texture": "#0"},
+				"down": {"uv": [9.5, 9, 10, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2.025, -1.5, 8.86603],
+			"to": [2.975, 8.5, 10.86603],
+			"rotation": {"angle": -30, "axis": "x", "origin": [8, 7.5, 8.86603]},
+			"faces": {
+				"north": {"uv": [8.5, 5.5, 8, 10.5], "texture": "#0"},
+				"east": {"uv": [7, 9.5, 6, 4.5], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [9, 5.5, 8.5, 10.5], "texture": "#0"},
+				"west": {"uv": [6, 9.5, 7, 4.5], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10, 8, 9.5, 9], "texture": "#0"},
+				"down": {"uv": [10, 9, 9.5, 10], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "furniture_chair_folding_unfolded",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				0,
+				{
+					"name": "bone1",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 1,
+					"children": [
+						1,
+						2,
+						3,
+						4,
+						{
+							"name": "bone2",
+							"origin": [8, 8, 9],
+							"scope": 0,
+							"color": 2,
+							"children": [5, 6]
+						}
+					]
+				}
+			]
+		}
+	]
+}
